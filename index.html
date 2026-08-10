@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>École Marocaine de TIA — Thérapie Intégrée d'Attachement</title>
+<meta name="description" content="La Thérapie Intégrée d'Attachement (TIA), développée par le Dr Hassan Rahioui : une psychothérapie brève et structurée fondée sur la science de l'attachement.">
+<link rel="icon" type="image/png" href="brand_assets/New-logo.png?v=2">
+<link rel="preload" as="image" href="brand_assets/hero-forest.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/styles.css?v=7">
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-hair">
+  <div class="max-w-site mx-auto px-6 h-20 flex items-center justify-between gap-6">
+    <a href="index.html" class="flex items-center shrink-0 focus-ring">
+      <img src="brand_assets/New-logo.png?v=2" alt="École Marocaine de TIA — Thérapie Intégrée d'Attachement" class="h-[58px] w-auto object-contain">
+    </a>
+
+    <div class="hidden xl:flex items-center gap-6">
+    <nav class="flex items-center gap-6 text-[14.5px] font-medium text-ink/80 whitespace-nowrap">
+      <a href="index.html" class="text-deep font-semibold focus-ring">Accueil</a>
+      <div class="relative group">
+        <button class="inline-flex items-center gap-1 hover:text-deep transition-colors focus-ring">
+          À propos
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-drop absolute left-0 top-full pt-3 w-64">
+          <div class="bg-white rounded-lg border border-hair shadow-soft-lg p-2">
+            <a href="description-tia.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Description de la TIA</a>
+            <a href="ecole-marocaine.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">École Marocaine de TIA</a>
+            <a href="association-mondiale.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Association Mondiale de TIA</a>
+          </div>
+        </div>
+      </div>
+      <a href="formations.html" class="hover:text-deep transition-colors focus-ring">Formations</a>
+      <div class="relative group">
+        <button class="inline-flex items-center gap-1 hover:text-deep transition-colors focus-ring">
+          Évènements
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-drop absolute left-0 top-full pt-3 w-64">
+          <div class="bg-white rounded-lg border border-hair shadow-soft-lg p-2">
+            <a href="evenements.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Congrès internationaux</a>
+            <a href="evenements.html#maroc" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Événements au Maroc</a>
+          </div>
+        </div>
+      </div>
+      <a href="recherche.html" class="hover:text-deep transition-colors focus-ring">Recherche</a>
+      <a href="annuaire.html" class="hover:text-deep transition-colors focus-ring">Annuaire</a>
+    </nav>
+      <a href="contact.html" class="btn-anim inline-flex items-center rounded-full bg-scarlet text-white text-sm font-medium px-5 py-2.5 hover:bg-scarlet-dark focus-ring">Contact</a>
+    </div>
+    <button id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center h-10 w-10 rounded-full text-ink btn-anim hover:bg-surface focus-ring shrink-0">
+      <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="xl:hidden hidden opacity-0 -translate-y-2 bg-white border-t border-hair">
+    <div class="px-5 py-6 flex flex-col gap-1 font-sans text-ink text-base">
+      <a href="index.html" class="mobile-link py-3 border-b border-hair text-deep font-semibold focus-ring">Accueil</a>
+      <a href="description-tia.html" class="mobile-link py-3 border-b border-hair focus-ring">Description de la TIA</a>
+      <a href="ecole-marocaine.html" class="mobile-link py-3 border-b border-hair focus-ring">École Marocaine de TIA</a>
+      <a href="association-mondiale.html" class="mobile-link py-3 border-b border-hair focus-ring">Association Mondiale de TIA</a>
+      <a href="formations.html" class="mobile-link py-3 border-b border-hair focus-ring">Formations</a>
+      <a href="evenements.html" class="mobile-link py-3 border-b border-hair focus-ring">Évènements</a>
+      <a href="recherche.html" class="mobile-link py-3 border-b border-hair focus-ring">Recherche</a>
+      <a href="annuaire.html" class="mobile-link py-3 border-b border-hair focus-ring">Annuaire de professionnels</a>
+      <a href="contact.html" class="mobile-link mt-3 inline-flex justify-center rounded-full bg-scarlet text-white font-medium px-5 py-3 hover:bg-scarlet-dark focus-ring">Contact et liens</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden hero-bg-forest">
+  <svg class="noise" xmlns="http://www.w3.org/2000/svg"><filter id="hero-noise"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#hero-noise)"/></svg>
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 relative">
+    <p class="text-[#8FD0A9] font-semibold uppercase text-xs tracking-[0.24em] mb-5">Thérapie Intégrée d'Attachement</p>
+    <h1 class="font-serif font-semibold tracking-tightest text-[2.4rem] leading-[1.12] md:text-6xl md:leading-[1.1] text-white">
+      Prendre soin avant<br>
+      de prodiguer des soins<br>
+      <span class="font-normal text-[1.25rem] md:text-2xl text-mist whitespace-nowrap">— H. Rahioui</span>
+    </h1>
+    <p class="mt-5 text-base md:text-lg text-mist leading-body max-w-[52ch]">
+      La Thérapie intégrée d'Attachement (TIA) est une thérapie limitée dans le temps qui est à la fois personnelle et interpersonnelle. Ainsi, la relation à soi repose sur l'estime de soi, tandis que la relation aux autres repose sur la confiance en soi et en l'autre.
+    </p>
+    <div class="mt-9 flex flex-wrap items-center gap-4">
+      <a href="https://www.youtube.com/watch?v=EBObIooSrNA" target="_blank" rel="noopener" class="btn-anim inline-flex items-center gap-3 rounded-full bg-white/95 text-deep font-medium pl-3 pr-6 py-2.5 shadow-soft-lg hover:bg-white focus-ring">
+        <span class="h-9 w-9 rounded-full bg-deep flex items-center justify-center shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        Découvrir la TIA en vidéo
+      </a>
+      <a href="formations.html" class="btn-anim inline-flex items-center rounded-full bg-transparent border border-white text-white font-medium px-6 py-3 hover:bg-white/10 focus-ring">
+        Nos formations
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO / LE CREATEUR ============ -->
+<section class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 grid lg:grid-cols-[0.85fr_1.15fr] gap-16 lg:gap-20 items-center">
+    <div class="rounded-lg shadow-soft-lg overflow-hidden aspect-[4/5]" style="border-radius:16px;">
+      <img src="brand_assets/Dr-Hassan.jpg" alt="Dr Hassan Rahioui" class="w-full h-full object-cover">
+    </div>
+    <div>
+      <p class="eyebrow text-xs md:text-sm mb-4">Le créateur</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.15] text-ink">La TIA : une thérapie qui vise à travailler le relationnel à soi et à l'autre</h2>
+      <p class="mt-6 text-base md:text-lg text-ink/80 leading-body">
+        Hassan Rahioui est psychiatre, addictologue et attachementiste titulaire d'un doctorat en psychologie et d'une habilitation à diriger les recherches (HDR). Il est chef du service des troubles du neurodéveloppement et de l'attachement chez l'adulte au C.H. Sainte-Anne à Paris (GHU Paris Psychiatrie et neurosciences). Il est président de l'Association française de thérapie interpersonnelle (AFTIP) et fondateur de l'École de thérapie intégrée d'attachement. Il a développé la Thérapie Intégrée d'Attachement à partir d'une longue pratique clinique auprès de patients présentant des troubles sous-tendant une insécurité d'attachement.
+      </p>
+      <div class="mt-7 pt-6 border-t border-hair flex flex-wrap gap-x-8 gap-y-3 text-sm">
+        <p><span class="font-semibold text-ink">Psychiatre</span> <span class="text-muted">· Addictologue · Psychothérapeute</span></p>
+        <p class="text-muted">C.H. Sainte-Anne, Paris</p>
+      </div>
+      <p class="mt-6 font-serif italic text-ink/70">— Dr Hassan Rahioui, <span class="not-italic">MD, Ph.D, HDR</span></p>
+      <a href="description-tia.html" class="btn-anim mt-8 inline-flex items-center gap-2 rounded-full border border-ink/20 text-ink font-medium px-6 py-3 hover:border-ink/40 hover:bg-ink/5 focus-ring">
+        Découvrir la TIA
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TROIS LEVIERS (PROGRAM BAND) ============ -->
+<section class="program-band">
+  <svg class="noise" xmlns="http://www.w3.org/2000/svg"><filter id="n1"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n1)"/></svg>
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 relative">
+    <p class="eyebrow eyebrow-on-green text-xs md:text-sm mb-4">Notre cadre</p>
+    <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.75rem] md:leading-[1.1] text-white mb-12 max-w-xl">Trois leviers au cœur de la TIA</h2>
+
+    <div class="space-y-5">
+      <div class="program-card program-card--a bg-white rounded-lg p-7 md:p-8 grid md:grid-cols-[1fr_1.6fr] gap-6 md:items-center">
+        <h3 class="font-serif text-xl font-semibold text-ink">01 — Psychopathologie</h3>
+        <p class="text-ink/75 leading-body">Face à un stress important, mettant en jeu la relation affective, l'activation du système d'attachement du sujet fait intervenir, à travers un processus complexe, plusieurs niveaux, dont les trois principaux sont : les représentations de soi et d'autrui, la régulation émotionnelle d'attachement ainsi que les relations interpersonnelles.</p>
+      </div>
+      <div class="program-card program-card--b bg-white rounded-lg p-7 md:p-8 grid md:grid-cols-[1fr_1.6fr] gap-6 md:items-center">
+        <h3 class="font-serif text-xl font-semibold text-ink">02 — Relation thérapeutique</h3>
+        <p class="text-ink/75 leading-body">La relation thérapeutique repose sur une véritable relation d'attachement entre le thérapeute et le patient. Le thérapeute, selon son propre style d'attachement, et en mettant en place un cadre prévisible et sensible, offre à son patient une base de sécurité. Le patient, de son côté, vit cette relation à travers son propre style d'attachement.</p>
+      </div>
+      <div class="program-card program-card--c bg-white rounded-lg p-7 md:p-8 grid md:grid-cols-[1fr_1.6fr] gap-6 md:items-center">
+        <h3 class="font-serif text-xl font-semibold text-ink">03 — Intervention</h3>
+        <p class="text-ink/75 leading-body">Thérapie structurée en cinq étapes. Techniques spécifiques (ADES, RR, CINA) modulées et adaptées selon le style et le niveau d'insécurité d'attachement du patient.</p>
+      </div>
+    </div>
+
+    <a href="description-tia.html" class="btn-anim mt-10 inline-flex items-center gap-2 rounded-full bg-white text-deep font-medium px-7 py-3.5 shadow-soft hover:bg-white hover:shadow-soft-lg focus-ring">
+      Explorer la TIA
+    </a>
+  </div>
+</section>
+
+<!-- ============ VIDEO ============ -->
+<section id="video" class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="max-w-2xl mx-auto text-center">
+      <p class="eyebrow text-xs md:text-sm mb-4">En vidéo</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-2xl md:text-3xl text-ink">Découvrir la TIA en vidéo</h2>
+    </div>
+
+    <div class="max-w-3xl mx-auto mt-9">
+      <div class="relative shadow-soft-lg" style="aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden;">
+        <iframe src="https://www.youtube-nocookie.com/embed/EBObIooSrNA" title="La Thérapie Intégrée d'Attachement — 9e Congrès international" loading="lazy" allow="accelerated-download; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:100%;height:100%;border:0;"></iframe>
+      </div>
+      <p class="text-sm font-medium text-ink/70 mt-4 text-center">9e Congrès international — La Thérapie Intégrée d'Attachement</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DERNIERES PUBLICATIONS ============ -->
+<section class="bg-surface2">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="flex items-end justify-between mb-10 gap-4 flex-wrap">
+      <div>
+        <p class="eyebrow text-xs md:text-sm mb-3">Recherche</p>
+        <h2 class="font-serif font-semibold tracking-tightest text-2xl md:text-3xl text-ink">Dernières publications</h2>
+      </div>
+      <a href="recherche.html" class="link-underline text-medium hover:text-deep font-medium focus-ring text-sm">Voir tout →</a>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <a href="recherche.html" class="card-lift group flex gap-5 bg-white rounded-lg border border-hair shadow-soft-sm p-5 focus-ring">
+        <img src="https://placehold.co/200x200/00502A/F7FAF8?text=2025" alt="" class="w-24 h-24 rounded-sm object-cover shrink-0">
+        <div>
+          <p class="text-xs uppercase tracking-wide mb-1.5"><span class="text-medium font-semibold">Étude pilote clinique</span> <span class="text-muted font-medium">· 2025</span></p>
+          <p class="font-serif text-lg font-semibold text-ink leading-snug group-hover:text-deep transition-colors">Thérapie Intégrée d'Attachement pour le trouble dépressif persistant</p>
+          <p class="text-muted text-sm mt-2">L. Kheirallah, J. Belbeze, H. Rahioui</p>
+        </div>
+      </a>
+      <a href="recherche.html" class="card-lift group flex gap-5 bg-white rounded-lg border border-hair shadow-soft-sm p-5 focus-ring">
+        <img src="https://placehold.co/200x200/1D6B45/F7FAF8?text=2025" alt="" class="w-24 h-24 rounded-sm object-cover shrink-0">
+        <div>
+          <p class="text-xs uppercase tracking-wide mb-1.5"><span class="text-medium font-semibold">Neurodéveloppement</span> <span class="text-muted font-medium">· 2025</span></p>
+          <p class="font-serif text-lg font-semibold text-ink leading-snug group-hover:text-deep transition-colors">Borderline personality: revisiting its classification as a neurodevelopmental disorder</p>
+          <p class="text-muted text-sm mt-2">H. Rahioui et collaborateurs</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LE LIVRE ============ -->
+<section id="le-livre" class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 grid md:grid-cols-[0.85fr_1.15fr] gap-12 md:gap-16 items-start">
+    <div class="max-w-xs mx-auto md:max-w-none md:mx-0 min-[900px]:sticky min-[900px]:top-8">
+      <img src="brand_assets/Book.jpg" width="400" height="597" loading="lazy" alt="Couverture — La thérapie intégrée d'attachement, Hassan Rahioui, préface de Boris Cyrulnik, éditions Érès" class="w-full h-auto rounded-lg shadow-soft-lg object-contain">
+    </div>
+    <div>
+      <p class="eyebrow text-xs md:text-sm mb-4">L'ouvrage de référence</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-2xl md:text-3xl text-ink mb-2">Un livre pour comprendre et envisager autrement l'insécurité d'attachement</h2>
+      <p class="text-ink/75 leading-body mb-8"><span class="font-serif italic">La thérapie intégrée d'attachement</span> — Préface de Boris Cyrulnik · Éditeur Érès · Janvier 2026</p>
+
+      <div class="mb-8">
+        <p class="eyebrow text-xs mb-3">Préface — Boris Cyrulnik</p>
+        <blockquote class="border-l-2 border-medium pl-5">
+          <p class="font-serif italic text-ink/80 leading-body text-sm md:text-base">« La Thérapie intégrée d'attachement (TIA) est une thérapie limitée dans le temps qui a été développée pour répondre de manière adéquate aux besoins spécifiques des patients avec une insécurité d'attachement (…) Fidèle aux principes de Bowlby, elle a pour visée de les aider à réélaborer leur représentation de soi et de l'autre, à restaurer leur estime de soi, leur confiance et capacité à entrer en lien. En articulant passé et présent dans un double mouvement attachemental réciproque, elle mobilise pensée, émotion et, parfois, sensorialité corporelle. Cet ouvrage expose les fondements conceptuels de la TIA et en présente les applications cliniques dans une perspective didactique, facilitant son appropriation et la mise en pratique des outils qu'elle propose. Afin d'en élargir les indications, des protocoles différenciés ont été élaborés pour les situations aiguës ou chroniques, et adaptés aux adolescents, aux adultes, aux couples et aux familles. »</p>
+        </blockquote>
+      </div>
+
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-medium mb-4">Avis lecteurs</p>
+      <div class="space-y-4 mb-8">
+        <blockquote class="bg-surface rounded-lg border border-hair p-5">
+          <p class="font-serif italic text-ink/85 leading-body text-sm">« Un ouvrage fondateur qui introduit une thérapie de l'attachement, au service du soin et du changement durable. Hassan Rahioui propose une approche innovante et accessible de la théorie de l'attachement. Une lecture essentielle pour enrichir sa pratique thérapeutique. »</p>
+          <p class="mt-3 text-sm font-medium text-muted not-italic">— Céline, commentaire lectrice</p>
+        </blockquote>
+        <blockquote class="bg-surface rounded-lg border border-hair p-5">
+          <p class="font-serif italic text-ink/85 leading-body text-sm">« Un livre intéressant qui illustre l'influence de leur passé et de leurs relations sur leur bien-être actuel. L'auteur y explique de manière claire comment nos premiers liens d'affection façonnent notre façon de réagir au stress et aux émotions une fois adulte (…) Une lecture enrichissante pour découvrir une approche moderne de la psychologie, centrée sur la relation. »</p>
+          <p class="mt-3 text-sm font-medium text-muted not-italic">— Radhouane S., commentaire lecteur</p>
+        </blockquote>
+        <blockquote class="bg-surface rounded-lg border border-hair p-5">
+          <p class="font-serif italic text-ink/85 leading-body text-sm">« Très bon ouvrage. Livre qui reprend les bases de la théorie de l'attachement et permet aux psychologues et aux psychiatres une mise en pratique de ses enseignements auprès des patients à travers la thérapie détaillée que propose le Docteur Rahioui. »</p>
+          <p class="mt-3 text-sm font-medium text-muted not-italic">— Océane D.</p>
+        </blockquote>
+      </div>
+      <p class="mt-6"><span class="text-sm text-muted">Lien associé : </span><a href="https://www.editions-eres.com/ouvrage/5528/la-therapie-integree-dattachement" target="_blank" rel="noopener" class="link-underline text-[1.1rem] text-medium hover:text-deep font-semibold focus-ring">Commander l'ouvrage — editions-eres.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="bg-surface">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <p class="text-ink font-serif text-xl md:text-2xl font-semibold">Restez informés</p>
+      <p class="mt-2 text-ink/70 leading-body">Recevez les prochaines dates de formation, congrès et publications de l'École Marocaine de TIA.</p>
+    </div>
+    <form class="flex flex-col sm:flex-row gap-3" onsubmit="return false;">
+      <input type="text" placeholder="Nom complet" class="w-full sm:w-44 rounded-full border border-hair bg-white px-5 py-3 text-sm text-ink placeholder:text-muted focus-ring">
+      <input type="email" placeholder="Email" required class="w-full rounded-full border border-hair bg-white px-5 py-3 text-sm text-ink placeholder:text-muted focus-ring">
+      <button type="submit" class="btn-anim shrink-0 inline-flex items-center justify-center rounded-full bg-ink text-white font-medium px-7 py-3 hover:bg-black focus-ring">S'abonner</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ PRATICIENS (AVATAR GRID) ============ -->
+<section class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 grid lg:grid-cols-[1fr_1fr] gap-14 items-center">
+    <div class="avatar-grid grid grid-cols-4 gap-3 max-w-md">
+      <img src="https://placehold.co/200x200/00502A/F7FAF8?text=" alt="">
+      <img src="https://placehold.co/200x200/1D6B45/F7FAF8?text=" alt="">
+      <img src="https://placehold.co/200x200/EEF3F0/5D6F65?text=" alt="">
+      <img src="https://placehold.co/200x200/5D6F65/F7FAF8?text=" alt="">
+      <img src="https://placehold.co/200x200/EEF3F0/00502A?text=" alt="">
+      <img src="https://placehold.co/200x200/1D6B45/F7FAF8?text=" alt="">
+      <img src="https://placehold.co/200x200/00502A/F7FAF8?text=" alt="">
+      <img src="https://placehold.co/200x200/EEF3F0/5D6F65?text=" alt="">
+    </div>
+    <div>
+      <p class="eyebrow text-xs md:text-sm mb-4">Annuaire de professionnels</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.15] text-ink">Trouver un thérapeute formé à la TIA</h2>
+      <p class="mt-5 text-base md:text-lg text-ink/80 leading-body">
+        Localisez un professionnel certifié, en présentiel ou à distance, selon votre région et votre spécialité recherchée.
+      </p>
+      <a href="annuaire.html" class="btn-anim mt-8 inline-flex items-center justify-center rounded-full bg-scarlet text-white font-medium px-7 py-3.5 shadow-scarlet hover:bg-scarlet-dark focus-ring">
+        Trouver un praticien
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-gradient text-white">
+  <svg class="noise" xmlns="http://www.w3.org/2000/svg"><filter id="n3"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n3)"/></svg>
+  <div class="max-w-site mx-auto px-6 pt-16 pb-10 relative">
+    <div class="grid md:grid-cols-[1.3fr_1fr_1fr_1fr] gap-10">
+      <div>
+        <a href="index.html" class="flex items-center focus-ring w-fit">
+          <img src="brand_assets/footer-02.png" alt="École Marocaine de TIA — Thérapie Intégrée d'Attachement" class="h-12 w-auto object-contain">
+        </a>
+        <p class="mt-5 text-mist text-sm leading-body max-w-sm">Nous défendons une conviction simple : mieux se lier, à soi et aux autres, devrait être un droit accessible à tous ; et non un privilège. Nous transmettons aux professionnels de la santé mentale une formation rigoureuse et exigeante portant sur les troubles du lien — en partenariat avec l'Association Mondiale de TIA, au Maroc et au-delà.</p>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Navigation</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="description-tia.html" class="link-underline hover:text-white focus-ring">Description de la TIA</a></li>
+          <li><a href="ecole-marocaine.html" class="link-underline hover:text-white focus-ring">École Marocaine de TIA</a></li>
+          <li><a href="association-mondiale.html" class="link-underline hover:text-white focus-ring">Association Mondiale de TIA</a></li>
+          <li><a href="evenements.html" class="link-underline hover:text-white focus-ring">Évènements</a></li>
+          <li><a href="recherche.html" class="link-underline hover:text-white focus-ring">Recherche</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Ressources</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="formations.html" class="link-underline hover:text-white focus-ring">Formations</a></li>
+          <li><a href="annuaire.html" class="link-underline hover:text-white focus-ring">Annuaire de professionnels</a></li>
+          <li><a href="https://www.e-tia.fr" target="_blank" rel="noopener" class="link-underline hover:text-white focus-ring">www.e-tia.fr</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Contact</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li>Maroc — coordonnées à venir</li>
+          <li><a href="mailto:contact@e-tia.fr" class="link-underline hover:text-white focus-ring">contact@e-tia.fr</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  function closeMenu() {
+    menu.classList.add('opacity-0', '-translate-y-2');
+    toggle.setAttribute('aria-expanded', 'false');
+    iconOpen.classList.remove('hidden'); iconClose.classList.add('hidden');
+    setTimeout(() => menu.classList.add('hidden'), 280);
+  }
+  function openMenu() {
+    menu.classList.remove('hidden');
+    requestAnimationFrame(() => menu.classList.remove('opacity-0', '-translate-y-2'));
+    toggle.setAttribute('aria-expanded', 'true');
+    iconOpen.classList.add('hidden'); iconClose.classList.remove('hidden');
+  }
+  toggle.addEventListener('click', () => {
+    (toggle.getAttribute('aria-expanded') === 'true') ? closeMenu() : openMenu();
+  });
+  document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', closeMenu));
+
+  const siteHeader = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    siteHeader.classList.toggle('scrolled', window.scrollY > 8);
+  }, { passive: true });
+
+  if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    const revealEls = document.querySelectorAll('section > .max-w-site');
+    revealEls.forEach(el => el.classList.add('reveal-init'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+  }
+</script>
+</body>
+</html>

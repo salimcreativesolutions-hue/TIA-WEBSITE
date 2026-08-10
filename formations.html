@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formations — École Marocaine de TIA</title>
+<meta name="description" content="Programmes de formation à la Thérapie Intégrée d'Attachement 2026–2027 : trois parcours, méthodes pédagogiques, informations pratiques et candidature.">
+<link rel="icon" type="image/png" href="brand_assets/New-logo.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/styles.css?v=7">
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-hair">
+  <div class="max-w-site mx-auto px-6 h-20 flex items-center justify-between gap-6">
+    <a href="index.html" class="flex items-center shrink-0 focus-ring">
+      <img src="brand_assets/New-logo.png?v=2" alt="École Marocaine de TIA — Thérapie Intégrée d'Attachement" class="h-[58px] w-auto object-contain">
+    </a>
+    <div class="hidden xl:flex items-center gap-6">
+    <nav class="flex items-center gap-6 text-[14.5px] font-medium text-ink/80 whitespace-nowrap">
+      <a href="index.html" class="hover:text-deep transition-colors focus-ring">Accueil</a>
+      <div class="relative group">
+        <button class="inline-flex items-center gap-1 hover:text-deep transition-colors focus-ring">
+          À propos
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-drop absolute left-0 top-full pt-3 w-64">
+          <div class="bg-white rounded-lg border border-hair shadow-soft-lg p-2">
+            <a href="description-tia.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Description de la TIA</a>
+            <a href="ecole-marocaine.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">École Marocaine de TIA</a>
+            <a href="association-mondiale.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Association Mondiale de TIA</a>
+          </div>
+        </div>
+      </div>
+      <a href="formations.html" class="text-deep font-semibold focus-ring">Formations</a>
+      <div class="relative group">
+        <button class="inline-flex items-center gap-1 hover:text-deep transition-colors focus-ring">
+          Évènements
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-drop absolute left-0 top-full pt-3 w-64">
+          <div class="bg-white rounded-lg border border-hair shadow-soft-lg p-2">
+            <a href="evenements.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Congrès internationaux</a>
+            <a href="evenements.html#maroc" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Événements au Maroc</a>
+          </div>
+        </div>
+      </div>
+      <a href="recherche.html" class="hover:text-deep transition-colors focus-ring">Recherche</a>
+      <a href="annuaire.html" class="hover:text-deep transition-colors focus-ring">Annuaire</a>
+    </nav>
+      <a href="contact.html" class="btn-anim inline-flex items-center rounded-full bg-scarlet text-white text-sm font-medium px-5 py-2.5 hover:bg-scarlet-dark focus-ring">Contact</a>
+    </div>
+    <button id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center h-10 w-10 rounded-full text-ink btn-anim hover:bg-surface focus-ring shrink-0">
+      <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="xl:hidden hidden opacity-0 -translate-y-2 bg-white border-t border-hair">
+    <div class="px-5 py-6 flex flex-col gap-1 font-sans text-ink text-base">
+      <a href="index.html" class="mobile-link py-3 border-b border-hair focus-ring">Accueil</a>
+      <a href="description-tia.html" class="mobile-link py-3 border-b border-hair focus-ring">Description de la TIA</a>
+      <a href="ecole-marocaine.html" class="mobile-link py-3 border-b border-hair focus-ring">École Marocaine de TIA</a>
+      <a href="association-mondiale.html" class="mobile-link py-3 border-b border-hair focus-ring">Association Mondiale de TIA</a>
+      <a href="formations.html" class="mobile-link py-3 border-b border-hair text-deep font-semibold focus-ring">Formations</a>
+      <a href="evenements.html" class="mobile-link py-3 border-b border-hair focus-ring">Évènements</a>
+      <a href="recherche.html" class="mobile-link py-3 border-b border-hair focus-ring">Recherche</a>
+      <a href="annuaire.html" class="mobile-link py-3 border-b border-hair focus-ring">Annuaire de professionnels</a>
+      <a href="contact.html" class="mobile-link mt-3 inline-flex justify-center rounded-full bg-scarlet text-white font-medium px-5 py-3 hover:bg-scarlet-dark focus-ring">Contact et liens</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero-photo">
+  <img src="https://placehold.co/1920x1080/00502A/00502A?text=+" alt="" class="absolute inset-0 w-full h-full object-cover">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <p class="eyebrow eyebrow-on-green text-xs md:text-sm mb-5">Se former 2026–2027 · Programmes de formation TIA</p>
+    <h1 class="font-serif font-semibold tracking-tightest text-[2.3rem] leading-[1.12] md:text-5xl md:leading-[1.1] text-white max-w-2xl">
+      Formations à la Thérapie Intégrée d'Attachement
+    </h1>
+    <p class="mt-6 text-base md:text-lg text-mist leading-body max-w-[58ch]">
+      Animées par le Dr Rahioui, les psychologues du CTIA Sainte-Anne et des intervenants internationaux. Ouvertes à l'ensemble des professionnels du champ médical, médico-social et de l'éducation nationale.
+    </p>
+  </div>
+</section>
+
+<!-- ============ TRAINING PROGRAMS ============ -->
+<section class="bg-surface2">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="max-w-3xl mb-12">
+      <p class="text-base md:text-lg text-ink/80 leading-body">Nos formations sont réservées à des soignants et non soignants sous réserve d'acceptation de leurs candidatures.</p>
+      <p class="mt-4 font-semibold text-ink leading-body">Un justificatif de diplôme et/ou d'études est demandé à l'inscription.</p>
+    </div>
+
+    <p class="eyebrow text-xs md:text-sm mb-4">Trois parcours selon votre profil</p>
+    <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.75rem] md:leading-[1.1] text-ink mb-12 max-w-xl">Choisissez votre parcours</h2>
+
+    <div class="space-y-5">
+      <div class="program-card program-card--a bg-white rounded-lg overflow-hidden grid md:grid-cols-[0.9fr_1.6fr]">
+        <div class="p-7 md:p-8 md:border-r border-hair">
+          <h3 class="font-serif text-xl font-semibold text-medium mb-3">Psychothérapie</h3>
+          <p class="text-ink font-medium leading-body">Psychiatres, résidents en psychiatrie, psychologues et étudiants M2.</p>
+        </div>
+        <div class="p-7 md:p-8 flex flex-col justify-between gap-6">
+          <p class="text-ink/75 leading-body">Un parcours complet mêlant bases théoriques, conduite de séance et supervision clinique — pour intégrer la TIA au cœur de votre pratique psychothérapeutique.</p>
+          <a href="brand_assets/Programme-Formation-TIA-2026-2027.pdf" target="_blank" rel="noopener" class="btn-anim inline-flex w-fit items-center gap-2 rounded-full bg-deep text-white text-sm font-medium px-6 py-2.5 hover:bg-deep-dark hover:shadow-soft focus-ring">En savoir plus</a>
+        </div>
+      </div>
+
+      <div class="program-card program-card--b bg-white rounded-lg overflow-hidden grid md:grid-cols-[0.9fr_1.6fr]">
+        <div class="p-7 md:p-8 md:border-r border-hair">
+          <h3 class="font-serif text-xl font-semibold text-medium mb-3">Intervention</h3>
+          <p class="text-ink font-medium leading-body">Tout professionnel du champ psycho-social (sur justificatif de diplôme).</p>
+        </div>
+        <div class="p-7 md:p-8 flex flex-col justify-between gap-6">
+          <p class="text-ink/75 leading-body">Programme complet en pièce jointe — pour mobiliser les principes de l'attachement dans l'accompagnement quotidien, hors cadre strictement thérapeutique.</p>
+          <a href="brand_assets/Programme-Formation-TIA-2026-2027.pdf" target="_blank" rel="noopener" class="btn-anim inline-flex w-fit items-center gap-2 rounded-full bg-deep text-white text-sm font-medium px-6 py-2.5 hover:bg-deep-dark hover:shadow-soft focus-ring">En savoir plus</a>
+        </div>
+      </div>
+
+      <div class="program-card program-card--c bg-white rounded-lg overflow-hidden grid md:grid-cols-[0.9fr_1.6fr]">
+        <div class="p-7 md:p-8 md:border-r border-hair">
+          <h3 class="font-serif text-xl font-semibold text-deep mb-3">Counseling</h3>
+          <p class="text-ink font-medium leading-body">Médecins généralistes.</p>
+        </div>
+        <div class="p-7 md:p-8 flex flex-col justify-between gap-6">
+          <p class="text-ink/75 leading-body">Un parcours pensé pour repérer l'insécurité d'attachement en consultation et orienter vos patients avec les bons outils relationnels.</p>
+          <a href="brand_assets/Programme-Formation-TIA-2026-2027.pdf" target="_blank" rel="noopener" class="btn-anim inline-flex w-fit items-center gap-2 rounded-full bg-deep text-white text-sm font-medium px-6 py-2.5 hover:bg-deep-dark hover:shadow-soft focus-ring">En savoir plus</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFOS PRATIQUES + METHODES ============ -->
+<section class="bg-surface2">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="bg-white rounded-lg border border-hair shadow-soft-sm p-8">
+      <p class="eyebrow text-xs mb-5">Méthodes pédagogiques</p>
+      <ul class="space-y-3.5">
+        <li class="flex gap-3"><svg class="shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span class="text-ink/80 leading-body">Enseignement des bases théoriques (PowerPoint, PDF remis aux participants)</span></li>
+        <li class="flex gap-3"><svg class="shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span class="text-ink/80 leading-body">Conduite pratique en séance (grande part du programme) — sous la forme de jeux de rôles supervisés</span></li>
+        <li class="flex gap-3"><svg class="shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span class="text-ink/80 leading-body">Ateliers thérapeutiques en petit groupe (sous la forme d'intervisions autour de cas cliniques)</span></li>
+        <li class="flex gap-3"><svg class="shrink-0 mt-0.5" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span class="text-ink/80 leading-body">Séances de supervision de cas cliniques</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OBJECTIFS ============ -->
+<section class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="max-w-2xl mb-12">
+      <p class="eyebrow text-xs md:text-sm mb-4">Objectifs</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.1] text-ink">Ce que la formation vous apporte</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-surface rounded-lg border border-hair p-7">
+        <p class="font-semibold text-ink mb-2">Pour les thérapeutes</p>
+        <p class="text-ink/75 leading-body">Enrichir leur pratique d'une approche thérapeutique nouvelle. De nouveaux outils à intégrer à votre façon de travailler, notamment dans la relation thérapeutique.</p>
+      </div>
+      <div class="bg-surface rounded-lg border border-hair p-7">
+        <p class="font-semibold text-ink mb-2">Pour les autres professionnels</p>
+        <p class="text-ink/75 leading-body">Utiliser des outils issus de la théorie de l'attachement en pratique quotidienne.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CANDIDATER ============ -->
+<section id="candidater" class="bg-surface2">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="max-w-2xl mb-10">
+      <p class="eyebrow text-xs md:text-sm mb-4">Pour candidater</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.1] text-ink">Rejoindre notre prochaine formation</h2>
+    </div>
+    <div class="bg-white rounded-lg border border-hair shadow-soft-sm p-8 md:p-10">
+      <p class="text-ink/80 leading-body">
+        Ouverte aux psychiatres, médecins, internes, psychologues (diplômés ou masters), infirmiers, assistants sociaux, éducateurs et enseignants. Aucun prérequis en dehors d'un diplôme dans l'un de ces métiers.
+      </p>
+      <p class="mt-5 text-ink/80 leading-body">
+        Dossier (CV + lettre de motivation + copie du diplôme) à adresser à&nbsp;: <a href="mailto:contact@e-tia.fr" class="link-underline text-medium hover:text-deep focus-ring font-medium">contact@e-tia.fr</a>
+      </p>
+      <p class="mt-5 text-ink/80 leading-body">
+        <a href="brand_assets/Programme-Formation-TIA-2026-2027.pdf" target="_blank" rel="noopener" class="link-underline text-medium hover:text-deep focus-ring font-medium">Voir les programmes complets (PDF)</a>
+      </p>
+      <div class="mt-6 pt-6 border-t border-hair">
+        <p class="font-semibold text-ink mb-1.5">Accessibilité</p>
+        <p class="text-ink/75 leading-body">Chaque situation est étudiée au cas par cas et la prestation est adaptée en conséquence. Nous contacter directement.</p>
+      </div>
+      <a href="mailto:contact@e-tia.fr" class="btn-anim mt-8 inline-flex justify-center items-center rounded-full bg-scarlet text-white font-medium px-7 py-3.5 shadow-scarlet hover:bg-scarlet-dark focus-ring">
+        Envoyer mon dossier
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEMOIGNAGE ============ -->
+<section class="bg-surface">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <p class="text-muted text-xs max-w-2xl mx-auto text-center mb-8 leading-body">Ces témoignages sont recueillis auprès de professionnels formés à la TIA au C.H. Sainte-Anne. Ils reflètent des expériences cliniques réelles, présentées telles quelles, sans mise en scène marketing.</p>
+    <p class="font-serif italic text-center text-lg md:text-2xl md:leading-[1.55] text-ink max-w-3xl mx-auto">
+      « Je suis psychologue, et la TIA a profondément enrichi ma pratique. J'ai constaté que, chez beaucoup de jeunes adultes que je reçois pour une conduite addictive, le recours au produit fonctionnait comme une stratégie de régulation face à une insécurité d'attachement installée de longue date. La substance apportait d'abord un apaisement, et l'impression d'être enfin tranquille dans le lien aux autres — avant d'éloigner un peu plus de ce lien même. La TIA m'a permis de nommer ce qui se jouait là : derrière le comportement addictif, un besoin resté sans réponse de retrouver une base de sécurité. Cela a changé mon regard sur l'accompagnement des personnes que je rencontre. Je suis désormais attentive à ce que chacun cherche dans le produit et qu'il ne parvient parfois pas à trouver dans la relation. »
+    </p>
+    <p class="mt-8 text-muted text-sm font-medium text-center">— Meryem, psychologue exerçant au C.H. Sainte-Anne, Paris</p>
+
+    <p class="font-serif italic text-center text-lg md:text-2xl md:leading-[1.55] text-ink max-w-3xl mx-auto mt-14">
+      « Je suis psychologue clinicienne et cette formation sur la TIA dispensée par le Dr Rahioui m'a ouvert un champ d'éclairage théorique en plus de m'apporter un outil thérapeutique aussi riche qu'exigeant et efficace pour nos patients. Cette formation a eu la valeur d'un vrai enrichissement professionnel malgré mes années d'expérience. L'élaboration de la TIA représente une réelle révolution dans le champ de la clinique qui relève de la dysrégulation émotionnelle et de l'estime de soi ou la confiance en soi. »
+    </p>
+    <p class="mt-8 text-muted text-sm font-medium text-center">— Anissa, psychologue clinicienne</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-gradient text-white">
+  <svg class="noise" xmlns="http://www.w3.org/2000/svg"><filter id="n3"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n3)"/></svg>
+  <div class="max-w-site mx-auto px-6 pt-16 pb-10 relative">
+    <div class="grid md:grid-cols-[1.3fr_1fr_1fr_1fr] gap-10">
+      <div>
+        <a href="index.html" class="flex items-center focus-ring w-fit">
+          <img src="brand_assets/footer-02.png" alt="École Marocaine de TIA — Thérapie Intégrée d'Attachement" class="h-12 w-auto object-contain">
+        </a>
+        <p class="mt-5 text-mist text-sm leading-body max-w-sm">Nous défendons une conviction simple : mieux se lier, à soi et aux autres, devrait être un droit accessible à tous ; et non un privilège. Nous transmettons aux professionnels de la santé mentale une formation rigoureuse et exigeante portant sur les troubles du lien — en partenariat avec l'Association Mondiale de TIA, au Maroc et au-delà.</p>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Navigation</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="description-tia.html" class="link-underline hover:text-white focus-ring">Description de la TIA</a></li>
+          <li><a href="ecole-marocaine.html" class="link-underline hover:text-white focus-ring">École Marocaine de TIA</a></li>
+          <li><a href="association-mondiale.html" class="link-underline hover:text-white focus-ring">Association Mondiale de TIA</a></li>
+          <li><a href="evenements.html" class="link-underline hover:text-white focus-ring">Évènements</a></li>
+          <li><a href="recherche.html" class="link-underline hover:text-white focus-ring">Recherche</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Ressources</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="formations.html" class="link-underline hover:text-white focus-ring">Formations</a></li>
+          <li><a href="annuaire.html" class="link-underline hover:text-white focus-ring">Annuaire de professionnels</a></li>
+          <li><a href="https://www.e-tia.fr" target="_blank" rel="noopener" class="link-underline hover:text-white focus-ring">www.e-tia.fr</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Contact</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li>Maroc — coordonnées à venir</li>
+          <li><a href="mailto:contact@e-tia.fr" class="link-underline hover:text-white focus-ring">contact@e-tia.fr</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  function closeMenu() {
+    menu.classList.add('opacity-0', '-translate-y-2');
+    toggle.setAttribute('aria-expanded', 'false');
+    iconOpen.classList.remove('hidden'); iconClose.classList.add('hidden');
+    setTimeout(() => menu.classList.add('hidden'), 280);
+  }
+  function openMenu() {
+    menu.classList.remove('hidden');
+    requestAnimationFrame(() => menu.classList.remove('opacity-0', '-translate-y-2'));
+    toggle.setAttribute('aria-expanded', 'true');
+    iconOpen.classList.add('hidden'); iconClose.classList.remove('hidden');
+  }
+  toggle.addEventListener('click', () => {
+    (toggle.getAttribute('aria-expanded') === 'true') ? closeMenu() : openMenu();
+  });
+  document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', closeMenu));
+
+  const siteHeader = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    siteHeader.classList.toggle('scrolled', window.scrollY > 8);
+  }, { passive: true });
+
+  if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    const revealEls = document.querySelectorAll('section > .max-w-site');
+    revealEls.forEach(el => el.classList.add('reveal-init'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+  }
+</script>
+</body>
+</html>

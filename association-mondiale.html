@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<!--
+  CONTENU MASQUÉ TEMPORAIREMENT (page "Association Mondiale de TIA").
+
+  Le corps de page d'origine (tout ce qui suivait le hero) est enveloppé
+  dans <template id="hidden-page-content"> ... </template>. Note
+  technique : un simple commentaire HTML n'a pas pu être utilisé ici, car
+  ce bloc contient déjà ses propres commentaires (les séparateurs de
+  section "==== NOM ===="), et les commentaires HTML ne peuvent pas
+  s'imbriquer : la séquence de fermeture de commentaire du tout premier
+  séparateur aurait refermé ce commentaire-ci prématurément et laissé du
+  texte brut visible sur la page. <template> résout ce problème : son
+  contenu n'est jamais rendu, ne fait pas partie du DOM actif, n'est pas
+  indexé par les moteurs de recherche, et n'utilise ni display:none ni
+  visibility:hidden.
+
+  Pour réactiver le contenu : supprimer uniquement les deux balises
+  <template id="hidden-page-content"> et </template> qui l'entourent
+  (repérables plus bas), sans toucher au markup à l'intérieur.
+
+  En attendant, la page affiche : le hero (titre seul), puis un bloc
+  visible et centré pointant vers le site officiel www.e-tia.fr — ce
+  bloc n'est PAS dans le <template>, il reste affiché même contenu
+  masqué. Header et footer restent en place, inchangés.
+-->
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Association Mondiale de Thérapie Intégrée d'Attachement — AMTIA</title>
+<meta name="description" content="L'Association Mondiale de Thérapie Intégrée d'Attachement (AMTIA) fédère cliniciens, chercheurs et formateurs autour de la Thérapie Intégrée d'Attachement, en France et à l'international.">
+<link rel="icon" type="image/png" href="brand_assets/New-logo.png?v=2">
+<link rel="preload" as="image" href="brand_assets/ecole-hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/styles.css?v=7">
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-hair">
+  <div class="max-w-site mx-auto px-6 h-20 flex items-center justify-between gap-6">
+    <a href="index.html" class="flex items-center shrink-0 focus-ring">
+      <img src="brand_assets/New-logo.png?v=2" alt="École Marocaine de TIA — Thérapie Intégrée d'Attachement" class="h-[58px] w-auto object-contain">
+    </a>
+    <div class="hidden xl:flex items-center gap-6">
+    <nav class="flex items-center gap-6 text-[14.5px] font-medium text-ink/80 whitespace-nowrap">
+      <a href="index.html" class="hover:text-deep transition-colors focus-ring">Accueil</a>
+      <div class="relative group">
+        <button class="inline-flex items-center gap-1 text-deep font-semibold focus-ring">
+          À propos
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-drop absolute left-0 top-full pt-3 w-64">
+          <div class="bg-white rounded-lg border border-hair shadow-soft-lg p-2">
+            <a href="description-tia.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Description de la TIA</a>
+            <a href="ecole-marocaine.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">École Marocaine de TIA</a>
+            <a href="association-mondiale.html" class="block px-4 py-3 rounded-sm text-deep font-semibold bg-surface focus-ring">Association Mondiale de TIA</a>
+          </div>
+        </div>
+      </div>
+      <a href="formations.html" class="hover:text-deep transition-colors focus-ring">Formations</a>
+      <div class="relative group">
+        <button class="inline-flex items-center gap-1 hover:text-deep transition-colors focus-ring">
+          Évènements
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-drop absolute left-0 top-full pt-3 w-64">
+          <div class="bg-white rounded-lg border border-hair shadow-soft-lg p-2">
+            <a href="evenements.html" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Congrès internationaux</a>
+            <a href="evenements.html#maroc" class="block px-4 py-3 rounded-sm text-ink hover:bg-surface focus-ring">Événements au Maroc</a>
+          </div>
+        </div>
+      </div>
+      <a href="recherche.html" class="hover:text-deep transition-colors focus-ring">Recherche</a>
+      <a href="annuaire.html" class="hover:text-deep transition-colors focus-ring">Annuaire</a>
+    </nav>
+      <a href="contact.html" class="btn-anim inline-flex items-center rounded-full bg-scarlet text-white text-sm font-medium px-5 py-2.5 hover:bg-scarlet-dark focus-ring">Contact</a>
+    </div>
+    <button id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center h-10 w-10 rounded-full text-ink btn-anim hover:bg-surface focus-ring shrink-0">
+      <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      <svg id="icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="xl:hidden hidden opacity-0 -translate-y-2 bg-white border-t border-hair">
+    <div class="px-5 py-6 flex flex-col gap-1 font-sans text-ink text-base">
+      <a href="index.html" class="mobile-link py-3 border-b border-hair focus-ring">Accueil</a>
+      <a href="description-tia.html" class="mobile-link py-3 border-b border-hair focus-ring">Description de la TIA</a>
+      <a href="ecole-marocaine.html" class="mobile-link py-3 border-b border-hair focus-ring">École Marocaine de TIA</a>
+      <a href="association-mondiale.html" class="mobile-link py-3 border-b border-hair text-deep font-semibold focus-ring">Association Mondiale de TIA</a>
+      <a href="formations.html" class="mobile-link py-3 border-b border-hair focus-ring">Formations</a>
+      <a href="evenements.html" class="mobile-link py-3 border-b border-hair focus-ring">Évènements</a>
+      <a href="recherche.html" class="mobile-link py-3 border-b border-hair focus-ring">Recherche</a>
+      <a href="annuaire.html" class="mobile-link py-3 border-b border-hair focus-ring">Annuaire de professionnels</a>
+      <a href="contact.html" class="mobile-link mt-3 inline-flex justify-center rounded-full bg-scarlet text-white font-medium px-5 py-3 hover:bg-scarlet-dark focus-ring">Contact et liens</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden hero-bg-ecole">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 relative">
+    <p class="eyebrow eyebrow-on-green text-xs md:text-sm mb-5">À propos</p>
+    <h1 class="font-serif font-semibold tracking-tightest text-[2.1rem] leading-[1.16] md:text-5xl md:leading-[1.12] text-white max-w-2xl">
+      Association Mondiale de TIA
+    </h1>
+  </div>
+</section>
+
+<!-- ============ LIEN OFFICIEL (visible, hors template) ============ -->
+<section class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 text-center">
+    <div class="max-w-md mx-auto bg-surface rounded-lg border border-hair shadow-soft-sm p-8">
+      <p class="text-sm text-muted mb-4">Retrouvez l'Association Mondiale de TIA sur son site officiel&nbsp;:</p>
+      <a href="https://www.e-tia.fr" target="_blank" rel="noopener noreferrer" class="btn-anim inline-flex items-center gap-2 rounded-full bg-deep text-white font-medium px-7 py-3.5 shadow-soft hover:bg-deep-dark hover:shadow-soft-lg focus-ring">
+        www.e-tia.fr
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENU MASQUÉ — réactiver en retirant les balises <template id="hidden-page-content"> et </template> ci-dessous -->
+<template id="hidden-page-content">
+
+<!-- ============ UNE COMMUNAUTE (OFFSET PHOTOS) ============ -->
+<section class="bg-white">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="max-w-[65ch]">
+      <p class="eyebrow text-xs md:text-sm mb-4">Une communauté scientifique</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.15] text-ink">Une histoire vivante depuis 2016</h2>
+      <p class="mt-5 text-base md:text-lg text-ink/80 leading-body">
+        Depuis la première Journée au C.H. Sainte-Anne en 2016, l'association organise chaque année des congrès internationaux qui jalonnent l'évolution des recherches sur l'attachement — jusqu'à sa 10<sup>e</sup> édition prévue à Paris en 2027, consacrée au neurodéveloppement et à l'attachement.
+      </p>
+      <p class="mt-4 text-base md:text-lg text-ink/80 leading-body">
+        En 2024, une conférence sur l'attachement s'est également tenue à Lausanne, en Suisse — un signe de l'ouverture croissante de la démarche à l'international.
+      </p>
+      <a href="evenements.html" class="btn-anim mt-7 inline-flex items-center gap-2 rounded-full border border-ink/20 text-ink font-medium px-6 py-3 hover:border-ink/40 hover:bg-ink/5 focus-ring">
+        Voir tous les congrès
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLLABORATION INTERNATIONALE ============ -->
+<section class="bg-surface2">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24">
+    <div class="max-w-2xl mb-12">
+      <p class="eyebrow text-xs md:text-sm mb-4">Collaboration internationale</p>
+      <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.1] text-ink">Une recherche portée à plusieurs pays</h2>
+      <p class="mt-5 text-base md:text-lg text-ink/80 leading-body">La validation scientifique de la TIA s'appuie sur des collaborations francophones actives, notamment une étude randomisée multicentrique menée conjointement par des équipes suisses et françaises.</p>
+    </div>
+    <div class="bg-white rounded-lg border border-hair shadow-soft-sm p-8 flex flex-col sm:flex-row gap-6 sm:items-center justify-between">
+      <div>
+        <p class="font-serif text-lg font-semibold text-ink">Étude randomisée multicentrique</p>
+        <p class="text-ink/75 leading-body mt-1">TIA dans l'épisode dépressif caractérisé — Équipes Suisse et France · collaboration internationale francophone en cours.</p>
+      </div>
+      <a href="recherche.html" class="btn-anim shrink-0 inline-flex items-center gap-2 rounded-full border border-ink/20 text-ink font-medium px-6 py-3 hover:border-ink/40 hover:bg-ink/5 focus-ring">
+        Voir la recherche
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA (GRADIENT BAND) ============ -->
+<section class="bg-surface">
+  <div class="max-w-site mx-auto px-6 py-14 md:py-24 text-center">
+    <h2 class="font-serif font-semibold tracking-tightest text-3xl md:text-[2.5rem] md:leading-[1.15] text-ink max-w-xl mx-auto">Rejoindre la communauté TIA</h2>
+    <p class="mt-5 text-base md:text-lg text-ink/80 leading-body max-w-xl mx-auto">Praticiens formés, chercheurs ou institutions partenaires — l'AMTIA et l'École Marocaine de TIA sont ouvertes aux collaborations.</p>
+    <a href="contact.html" class="btn-anim mt-9 inline-flex items-center justify-center rounded-full bg-scarlet text-white font-medium px-8 py-3.5 shadow-scarlet hover:bg-scarlet-dark focus-ring">
+      Nous contacter
+    </a>
+  </div>
+</section>
+
+</template>
+<!-- FIN CONTENU MASQUÉ -->
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-gradient text-white">
+  <svg class="noise" xmlns="http://www.w3.org/2000/svg"><filter id="n2"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n2)"/></svg>
+  <div class="max-w-site mx-auto px-6 pt-16 pb-10 relative">
+    <div class="grid md:grid-cols-[1.3fr_1fr_1fr_1fr] gap-10">
+      <div>
+        <a href="index.html" class="flex items-center focus-ring w-fit">
+          <img src="brand_assets/footer-02.png" alt="École Marocaine de TIA — Thérapie Intégrée d'Attachement" class="h-12 w-auto object-contain">
+        </a>
+        <p class="mt-5 text-mist text-sm leading-body max-w-sm">Nous défendons une conviction simple : mieux se lier, à soi et aux autres, devrait être un droit accessible à tous ; et non un privilège. Nous transmettons aux professionnels de la santé mentale une formation rigoureuse et exigeante portant sur les troubles du lien — en partenariat avec l'Association Mondiale de TIA, au Maroc et au-delà.</p>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Navigation</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="description-tia.html" class="link-underline hover:text-white focus-ring">Description de la TIA</a></li>
+          <li><a href="ecole-marocaine.html" class="link-underline hover:text-white focus-ring">École Marocaine de TIA</a></li>
+          <li><a href="association-mondiale.html" class="link-underline hover:text-white focus-ring">Association Mondiale de TIA</a></li>
+          <li><a href="evenements.html" class="link-underline hover:text-white focus-ring">Évènements</a></li>
+          <li><a href="recherche.html" class="link-underline hover:text-white focus-ring">Recherche</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Ressources</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li><a href="formations.html" class="link-underline hover:text-white focus-ring">Formations</a></li>
+          <li><a href="annuaire.html" class="link-underline hover:text-white focus-ring">Annuaire de professionnels</a></li>
+          <li><a href="https://www.e-tia.fr" target="_blank" rel="noopener" class="link-underline hover:text-white focus-ring">www.e-tia.fr</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-medium text-sm mb-4">Contact</p>
+        <ul class="space-y-3 text-sm text-mist">
+          <li>Maroc — coordonnées à venir</li>
+          <li><a href="mailto:contact@e-tia.fr" class="link-underline hover:text-white focus-ring">contact@e-tia.fr</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  function closeMenu() {
+    menu.classList.add('opacity-0', '-translate-y-2');
+    toggle.setAttribute('aria-expanded', 'false');
+    iconOpen.classList.remove('hidden'); iconClose.classList.add('hidden');
+    setTimeout(() => menu.classList.add('hidden'), 280);
+  }
+  function openMenu() {
+    menu.classList.remove('hidden');
+    requestAnimationFrame(() => menu.classList.remove('opacity-0', '-translate-y-2'));
+    toggle.setAttribute('aria-expanded', 'true');
+    iconOpen.classList.add('hidden'); iconClose.classList.remove('hidden');
+  }
+  toggle.addEventListener('click', () => {
+    (toggle.getAttribute('aria-expanded') === 'true') ? closeMenu() : openMenu();
+  });
+  document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', closeMenu));
+
+  const siteHeader = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    siteHeader.classList.toggle('scrolled', window.scrollY > 8);
+  }, { passive: true });
+
+  if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    const revealEls = document.querySelectorAll('section > .max-w-site');
+    revealEls.forEach(el => el.classList.add('reveal-init'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+  }
+</script>
+</body>
+</html>
